@@ -3,15 +3,19 @@ title: "Relay rush"
 permalink: /personal-projects/relay-rush
 author_profile: true
 ---
----
-##### Genre: arcade, adventure, puzzle, 2D, Top-Down
-##### Team size: Solo project
-##### Timeline: 1 month
-##### Released: June 2026
-##### Platforms: Web browser
-##### My role: Game designer, Level designer, Programmer, Pixel artist, Audio designer
-##### Tools: Godot, Libresprite, Ableton live, Microsoft word, Microsoft Excel, Photoshop
----
+
+<ul>
+<b>
+<li>Genre: arcade, adventure, puzzle, 2D, Top-Down
+<li>Team size: Solo project
+<li>Timeline: 1 month
+<li>Released: June 2026
+<li>Platforms: Web browser
+<li>My role: Solo developer
+<li>Tools: Godot, Libresprite, Ableton live, Microsoft word, Microsoft Excel, Photoshop
+</b>
+</ul>
+
 I wanted to make a game that takes positioning mechanics of "cross the road" games and mixes it with "tower defense" games and still be fun to play and accesible.
 
 You can play the game on browser **[here!](https://sassanthedev.itch.io/relay-rush)**
