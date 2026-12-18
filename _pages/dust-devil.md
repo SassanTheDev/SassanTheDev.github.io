@@ -3,39 +3,39 @@ title: "Dust devil"
 permalink: /personal-projects/devil-dust
 author_profile: true
 ---
+
+# Overview
+<ul>
+  <li><b>Genre:</b> Twin stick shooter, arcade, adventure, 3D  </li>
+  <li><b>Team size:</b> 2</li>
+  <li><b>Timeline:</b> 1 week ( for stop killing game community jam)  </li>
+  <li><b>Released:</b> July 2026</li>
+  <li><b>Platforms:</b> Web browser/Windows</li>
+  <li><b>My role:</b> Programmer, Game designer, Level designer</li>
+  <li><b>Tools:</b> Godot 4, Microsoft office, Google suite, Trello</li>
+</ul>
+
+**Play:** [Browser/Windows](https://aethewn.itch.io/dust-devil)  
+
+**Description:** Dust Devil is a 3D arcade twin-stick shooter inspired by science-fiction desert settings such as Dune and classic arcade action games. Players explore a hostile desert, engage enemy patrols, and survive increasingly dangerous encounters while maintaining momentum across large sand dunes.
 <video width="720" height="480" controls>
   <source src="/images/dust-devil-trailer.mp4" type="video/mp4">
 </video>
 
-**Genre:** Twin stick shooter, arcade, adventure, 3D  
-**Team size:** 2  
-**Duration:** 1 week ( for stop killing game community jam)  
-**Release date:** July 2026  
-**Platforms:** Web browser/Windows  
-**Roels:** Game designer, Level designer, Programmer  
-**Tools:** Godot 4, Microsoft office, Google suite, Trello  
-**Play:** [Browser/Windows](https://aethewn.itch.io/dust-devil)  
-**Description:** Dust Devil is a 3D arcade twin-stick shooter inspired by science-fiction desert settings such as Dune and classic arcade action games. Players explore a hostile desert, engage enemy patrols, and survive increasingly dangerous encounters while maintaining momentum across large sand dunes.
-
 # Responsibilities
-
----
 
 My contributions included:
 
-* Designing vehicle navigation system.
-* Designing infantry and enemy vehicle behaviors.
-* Designing combat encounters.
-* Designing UI/UX elements.
+* Vehicle navigation system.
+* Enemy vehicle behaviors
+* Infantry system.
+* Combat encounters.
 * Designing the desert level.
 * Creating and maintaining the Game Design Document.
-* Programming gameplay systems.
 
 # Vehicle navigation system
 
----
-
-### Design Goals
+### Goals
 
 Since the game is built around driving across large desert dunes, movement quality directly affected the entire player experience. A vehicle that felt too heavy would make combat frustrating, while a vehicle that was too loose would reduce player control.
 
@@ -59,24 +59,18 @@ Jumping over dunes lacked excitement.
 
 While the underlying system was technically solid, it did not support the fast-paced arcade experience we wanted.
 
-### Exploring solutions
+### Solutions
 
-Rather than replacing the physics system, I treated the plugin as a configurable framework and focused on redesigning its handling characteristics.
+Rather than replacing the vehicle system, I treated the plugin as a configurable framework and focused on redesigning its handling characteristics.
 
 To establish clear design targets, I analyzed arcade driving games such as PAKO 2, focusing on:
 
-Steering responsiveness.
-Drift forgiveness.
-Momentum management.
-Airborne control.
+- Steering responsiveness.
+- Drift forgiveness.
+- Momentum management.
+- Airborne control.
 
-![vehicle navigation balance editor](/images/dust-devil/vehicle-navigation-system-balance-editor.png)
-
-### Designing and balancing new navigation system
-
-Using these observations, I iteratively adjusted numerous handling parameters until the vehicle consistently delivered the intended player experience.
-
-![vehicle navigation balance spreadsheet](/images/dust-devil/vehicle-navigation-system-balance-spreadsheet.png)
+Using these observations, I iteratively changed and adjusted numerous functions and formulas until the vehicle consistently delivered the intended player experience.
 
 Additional effects were added to improve player feedback:
 
@@ -89,13 +83,13 @@ The redesigned handling successfully shifted the experience from simulation-orie
 
 Players could quickly change direction, drift confidently through encounters, and use dunes as opportunities for expressive movement rather than obstacles.
 
-Although built on an existing physics framework, careful tuning transformed the system into one that supported the intended gameplay experience.
+Although built on an existing vehicle navigation framework, careful tuning transformed the system into one that supported the intended gameplay experience.
 
 # Infantry Units
 
 ---
 
-### Design goals
+### Goals
 
 Infantry units were designed to create persistent environmental pressure during exploration.
 
@@ -110,61 +104,33 @@ Design objectives included:
 
 ### Root cause analysis
 
-Early implementations used over 200 individual 3D infantry units.
+Early implementations used over 200 individual infantry units with a fully 3D model for each one, causing a major performance issue specially on browser version. 
 
-While this achieved the desired battlefield density, performance quickly became a major issue.
+The second major cost was due to removing/recreating the instances whenever one was destroyed or created.
 
-This presented an important design trade-off:
+Third issue was due to the navigation system that calculated the path for each unit separately.
 
-Maintain the visual scale of encounters while reducing computational cost.
-
-### Exploring solutions
+### Solutions
 
 I approached the problem through multiple iterations.
 
-First, I removed unnecessary character models to reduce rendering cost.
-
-Although this improved performance, it was insufficient.
+First, I changed the character models to a simpler one to reduce rendering cost.
 
 Next, I implemented object pooling to eliminate frequent object creation and destruction during gameplay.
 
 Finally, I redesigned encounter composition by organizing infantry into patrol groups rather than treating every unit as an independent encounter.
 
-This reduced the total number of active enemies while preserving the player's perception of a populated battlefield.
-
-### Designing infantry units
-
-Infantry behavior was intentionally straightforward.
-
-Each squad followed a simple gameplay loop:
-
-* Patrol a designated area.
-* Detect nearby players.
-* Pursue the player.
-* Attack while within range.
-* Return to patrol after losing the target.
-
-A lightweight state machine controlled these behaviors, allowing enemy logic to remain predictable, easy to balance, and quick to iterate during development.
-
-An infantry manager handled pooled spawning and squad management.
-
-![enemy-ai-flowchart](/images/dust-devil/enemy-ai-flowchart.png)
-
-### Implementation
-
 To keep enemy behavior predictable while remaining extensible, I designed a simple state machine with Patrol, Chase, Attack and Return states. This made enemy behavior easier to tune and allowed rapid iteration during the jam.
 
 ### Results
 
-Grouping enemies and pooling instances significantly improved runtime performance while maintaining combat intensity.
+Grouping enemies and pooling instances significantly improved runtime performance by 75%  while maintaining combat intensity.
 
 The final design provided continuous pressure throughout exploration without overwhelming either the player or the hardware.
 
 # Enemy Vehicles
 
----
-
-### Design goals
+### Goals
 
 While infantry controlled space, enemy vehicles were designed to create dynamic pursuit encounters.
 
@@ -196,8 +162,6 @@ Their behavior:
 The combination of stationary infantry threats and mobile vehicle threats created different combat situations without requiring complex AI systems.
 
 Through iterations I found the optimal detection range and chasing range, at first it was too short so the infantry wouldn't follow the player as long as we wanted but by balnacing that, this issue was solved.
-
-### Implementation
 
 I used the state machine I made for the infantry units and similar to infantries I created a car manager system where it would spawn the cars from a pool.
 

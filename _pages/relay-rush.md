@@ -17,13 +17,15 @@ author_profile: true
   <li><b>Tools:</b> Godot, Libresprite, Ableton Live, Microsoft Word, Microsoft Excel, Photoshop</li>
 </ul>
 
+**Play:** [Relay rush](https://sassanthedev.itch.io/relay-rush)
+
+**Description:**
 Relay Rush is a 2D top-down arcade puzzle game that combines the positioning and movement challenges of classic road-crossing games with elements of tower defense genre, but this time you're the one passing the towers!
 
 The player navigates grid-based levels while managing energy, avoiding enemy attacks, and delivering packages. The goal was to create a game that was accessible to pick up, while offering enough challenge and variation to encourage replay.
 
 I developed the project independently over one month, taking responsibility for the complete production process: gameplay programming, level design, game design documentation, visual assets, audio, music, and UI.
 
-You can play the game on browser **[here!](https://sassanthedev.itch.io/relay-rush)**
 
 ![Trailer](/images/relay-rush-trailer.gif)
 
