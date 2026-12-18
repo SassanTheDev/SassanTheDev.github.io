@@ -80,33 +80,3 @@ I implemented power-ups to support the resource-management loop.
 The health power-up restores the player's health to its maximum value when collected. Charging stations replenish the player's energy.
 
 These interactions give the player opportunities to recover resources and make decisions about how to approach each level.
-
-### 5. Scene and Environment Management
-
-One of my architectural decisions was to keep important gameplay objects alive while changing the environment around them.
-
-The player and camera are children of the persistent `ContentManager`, rather than being recreated with every level scene. The `EnvironmentManager` is responsible for loading and removing different levels.
-
-I chose this approach because I wanted to retain the objects I needed between scenes and remove only the content that had to change, instead of repeatedly unloading and recreating everything.
-
-The `EventManager` provides signals for communication between systems. For example, environment changes, player enable/disable requests, package changes, and level completion are communicated through signals.
-
-## Development Process
-
-I developed Relay Rush as a solo project, working across design, programming, art, and audio.
-
-My workflow involved implementing gameplay features, testing them through manual playtesting, and using Godot's debugger and remote scene inspection to investigate behaviour. I also used temporary testing scenes when isolating or checking individual features.
-
-The game's resource system evolved during playtesting. The original design included health, energy, and a separate time parameter. I found that continuously draining energy could create the time pressure I wanted without requiring another resource to manage, so I removed the separate time parameter.
-
-This helped keep the gameplay systems focused on a smaller set of interconnected mechanics.
-
-## Technical Challenge and Design Decisions
-
-The main technical focus was implementing the grid-based movement system and connecting it to the environment's tile data and player resource configuration.
-
-The movement system needed to account for player input, tile passability, movement cooldowns, and energy consumption. Connecting the TileMap's custom data to player behaviour made it possible to define terrain-specific effects through level data.
-
-I also made a deliberate decision to keep the player and camera persistent between environment changes. This suited the structure of the game and avoided recreating objects that did not need to be replaced when loading a different scene.
-
-Other systems, including the enemy behaviours, power-ups, and UI interactions, were comparatively straightforward to implement within the project scope.
