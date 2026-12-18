@@ -3,9 +3,10 @@ title: "Relay rush"
 permalink: /personal-projects/relay-rush
 author_profile: true
 ---
+---
 
 # Overview
----
+
 <ul>
   <li><b>Genre:</b> arcade, adventure, puzzle, 2D, Top-Down</li>
   <li><b>Team size:</b> Solo project</li>
@@ -15,8 +16,6 @@ author_profile: true
   <li><b>My role:</b> Solo developer</li>
   <li><b>Tools:</b> Godot, Libresprite, Ableton Live, Microsoft Word, Microsoft Excel, Photoshop</li>
 </ul>
-
----
 
 I wanted to make a game that takes positioning mechanics of "cross the road" games and mixes it with "tower defense" games and still be fun to play and accesible.
 
