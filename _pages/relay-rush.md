@@ -5,15 +5,13 @@ author_profile: true
 ---
 
 <ul>
-<b>
-<li>Genre: arcade, adventure, puzzle, 2D, Top-Down
-<li>Team size: Solo project
-<li>Timeline: 1 month
-<li>Released: June 2026
-<li>Platforms: Web browser
-<li>My role: Solo developer
-<li>Tools: Godot, Libresprite, Ableton live, Microsoft word, Microsoft Excel, Photoshop
-</b>
+  <li><b>Genre:</b> arcade, adventure, puzzle, 2D, Top-Down</li>
+  <li><b>Team size:</b> Solo project</li>
+  <li><b>Timeline:</b> 1 month</li>
+  <li><b>Released:</b> June 2026</li>
+  <li><b>Platforms:</b> Web browser</li>
+  <li><b>My role:</b> Solo developer</li>
+  <li><b>Tools:</b> Godot, Libresprite, Ableton Live, Microsoft Word, Microsoft Excel, Photoshop</li>
 </ul>
 
 I wanted to make a game that takes positioning mechanics of "cross the road" games and mixes it with "tower defense" games and still be fun to play and accesible.
