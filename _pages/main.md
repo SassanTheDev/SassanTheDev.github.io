@@ -6,9 +6,7 @@ redirect_from:
   - /main/
   - /main.html
 ---
-Hello and thanks for visiting my portfolio!
-
-I'm a **system and technical designer**. My goal is to create engaging player experiences through meaningful mechanics. I believe in **elegant** design that achieves depth without unnecessary complexity.
+I'm a **game developer** with experience on Unity & Godot engines.
 
 Here's some of my work:
 
