@@ -9,11 +9,11 @@ redirect_from:
 <h1>Gameplay & system engineer</h1>
 Hello and welcome to my portfolio!
 
-I'm Sassan, a Gameplay & Systems Engineer with experience developing gameplay mechanics and working across various areas of game development, including networking, AI, physics, and UI systems.
+I'm Sassan, a gameplay & systems engineer with additional experience across various areas of game development, including networking, AI, physics, and UI systems.
 
 I work primarily with Godot and Unity, and have developed projects both independently and as part of a team. I enjoy tackling technical challenges, building engaging gameplay experiences, and turning ideas into functional, polished systems.
 
-Here are some of my projects, to see the full list checkout [Projects](/projects).
+Here are some of my projects, to see the full list please visit [Projects](/projects).
 
 # [Dust devil](/personal-projects/devil-dust)
 ![Dust devil](/images/dust-devil-cover.png)
