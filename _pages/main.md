@@ -7,8 +7,6 @@ redirect_from:
   - /main.html
 ---
 <h1>Gameplay & system engineer</h1>
-Gameplay & Systems Engineer
-
 Hello and welcome to my portfolio!
 
 I'm Sassan, a Gameplay & Systems Engineer with experience developing gameplay mechanics and working across various areas of game development, including networking, AI, physics, and UI systems.
