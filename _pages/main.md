@@ -37,7 +37,7 @@ Here are some of my projects, to see the full list checkout [Projects](/projects
 **Duration:** 1 month  
 **Release date:** June 2026  
 **Platforms:** Web browser  
-**Roles:** Solo developer
+**Roles:** Solo developer  
 **Tools:** Godot, Libresprite, Ableton live, Microsoft office, Photoshop  
 
 ***[View full breakdown](/personal-projects/relay-rush)***
