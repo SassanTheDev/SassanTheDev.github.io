@@ -6,9 +6,16 @@ redirect_from:
   - /main/
   - /main.html
 ---
-I'm a **game developer** with experience on Unity & Godot engines.
+<h1>Gameplay & system engineer</h1>
+Gameplay & Systems Engineer
 
-Here's some of my work:
+Hello and welcome to my portfolio!
+
+I'm Sassan, a Gameplay & Systems Engineer with experience developing gameplay mechanics and working across various areas of game development, including networking, AI, physics, and UI systems.
+
+I work primarily with Godot and Unity, and have developed projects both independently and as part of a team. I enjoy tackling technical challenges, building engaging gameplay experiences, and turning ideas into functional, polished systems.
+
+Here are some of my projects, to see the full list checkout [Projects](/projects).
 
 # [Dust devil](/personal-projects/devil-dust)
 ![Dust devil](/images/dust-devil-cover.png)
@@ -18,7 +25,7 @@ Here's some of my work:
 **Duration:** 1 week ( for stop killing game community jam)  
 **Release date:** July 2026  
 **Platforms:** Web browser, Windows  
-**Roles:** System designer, Level designer, Programmer  
+**Roles:** Programmer, System designer, Level designer  
 **Tools:** Godot, Trello, Google suite, Microsoft office  
 
 
@@ -32,7 +39,7 @@ Here's some of my work:
 **Duration:** 1 month  
 **Release date:** June 2026  
 **Platforms:** Web browser  
-**Roles:** Solo developer (Game designer, Level designer, Programmer, Pixel artist, Sound designer, Composer)  
+**Roles:** Solo developer
 **Tools:** Godot, Libresprite, Ableton live, Microsoft office, Photoshop  
 
 ***[View full breakdown](/personal-projects/relay-rush)***
