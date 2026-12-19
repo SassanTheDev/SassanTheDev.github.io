@@ -18,12 +18,12 @@ Here are some of my projects, to see the full list please visit [Projects](/proj
 # [The Ancient Tome: A Chronicle Unwritten](/personal-projects/tatacu)
 ![tatacu](/images/tatacu-cover.png)
  
-**Genre:** Text-based, RPG, Turn based combat, Pixel graphics
+**Genre:** Text-based, RPG, Turn based combat, Pixel graphics  
 **Team size:** 1 (solo developed)  
 **Duration:** 3 months (as a hobby project)  
 **Release date:** September 2026  
-**Platforms:** Web browser 
-**Roles:** Solo developer 
+**Platforms:** Web browser  
+**Roles:** Solo developer  
 **Tools:** Godot, Trello, Google suite, Microsoft office, Aseprite, Ableton live  
 
 
