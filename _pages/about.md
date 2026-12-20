@@ -8,38 +8,26 @@ redirect_from:
   - /resume
 ---
 ---
-I'm Sassan, a passionate game designer with a focus on **systems design and technical design**. I've loved video games for as long as I can remember, and I have always been fascinated by the systems, mechanics, and technology behind games, which led me to pursue game design with a focus on technical and systems design.
+I'm Sassan, a passionate gameplay and system engineer who also has experience with other areas of game development. I've studied electrical engineering but I've always loved video games for as long as I can remember and been fascinated by the technology behind them, which led me to pursue game development.
 
-Besides designing and programming, I have a solid understanding of the development process and the disciplines involved, including project management, art, marketing, sound design, and writing. This broad perspective allows me to write clear and concise GDDs, collaborate effectively with others, and account for technical and creative constraints. I learn quickly, adapt easily, and work effectively within different team structures and production workflows.
+Beside programming, I have a solid understanding of designing and other disciplines of game development, including project management, art, marketing, sound design, and narrative design. This broad perspective allows me to collaborate effectively with others and account for technical and creative constraints. I learn quickly, adapt easily, and work effectively within different team structures and production workflows.
 
-I believe an elegant design is the one that avoids unnecessary complexity while adding depth to the gameplay.
+I believe in elegant design and clean code architecture which allows for extentions without much modification.
 
-I'm committed to continuous learning and refining my craft through iteration. I approach every project as an opportunity to become a better designer.
+I'm committed to continuous learning and refining my craft through iteration. I approach every project as an opportunity to become a better developer.
+
+# Experiences
+
+* **Lead game designer at Coffee road studios (2026-present)**
+* **Freelancer (2021-present)**
+
+# Education
+
+* **Bachelor of electrical engineering at AUT**
 
 # SKILLS
----
-#### Technical design
 
-* Gameplay prototyping
-* Gameplay scripting
-* Technical design documentation
-* Feature implementation
-* Systems architecture
-* AI behavior design
-* Data-driven workflows
-* Engine integration
-
-#### Systems design
-* Core loops & mechanics
-* Progression design
-* Economy design
-* Combat design
-* Player motivation
-* Balancing & tuning
-* Emergent gameplay
-* Difficulty design
-
-#### Programming
+#### Programming languages
 * C++
 * C#
 * GDscript (Godot scripting language)
@@ -52,14 +40,15 @@ I'm committed to continuous learning and refining my craft through iteration. I 
 #### Software & Technologies
 * Unity
 * Godot
+* O3DE
 * Git & GitHub
 * Markdown
 * Microsoft office
-* Trello
 * Photoshop
 * Blender
 * Ableton
 * Visual Studio & Visual Studio Code
+* Jira, youtrack, trello, slack
 
 #### Leadership & Collaboration
 * Agile development (scrum & kanban)
@@ -71,4 +60,6 @@ I'm committed to continuous learning and refining my craft through iteration. I 
 * English (C1 level)
 * Japanese (N5 level)
 
+
+# 
 If you'd like a copy of my resume, you can [download it here](/files/sassan-nourian-resume.pdf).
