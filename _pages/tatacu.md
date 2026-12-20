@@ -89,9 +89,12 @@ The character page was designed to provide players with a centralized overview o
 
 I took inspiration from the equipment interface in World of Warcraft, where players can manage individual equipment slots and immediately see how their equipment affects their character.
 
-![WoW character panel](/images/character-panel-wow.png)
-
-![tatacu character panel](/images/tatacu-character-panel.png)
+<p align="center">
+  <img src="/images/character-panel-wow.png" alt="WoW character panel" />
+</p>
+<p align="center">
+  <img src="/images/tatacu-character-panel.png" alt="tatacu character panel" />
+</p>
 
 
 The equipment system includes 11 slots covering armor, accessories, and weapons.
