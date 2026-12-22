@@ -15,8 +15,9 @@ I work primarily with Godot and Unity, and have developed projects both independ
 
 Here are some of my projects, to see the full list please visit [Projects](/projects).
 
+
 # [The Ancient Tome: A Chronicle Unwritten](/personal-projects/tatacu)
-![tatacu](/images/tatacu-cover.png)
+<img src="/images/tatacu-cover.png" width="315" height="250" />
  
 **Genre:** Text-based, RPG, Turn based combat, Pixel graphics  
 **Team size:** 1 (solo developed)  
